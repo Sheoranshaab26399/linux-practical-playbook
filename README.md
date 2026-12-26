@@ -1,8 +1,44 @@
 # Linux Practical Playbook
 
+[![Linux](https://img.shields.io/badge/Linux-Fundamentals-2E5B9A?style=flat-square&logo=linux&logoColor=white)](https://www.kernel.org/)
+![Bash](https://img.shields.io/badge/Shell-Bash-167A65?style=flat-square&logo=gnubash&logoColor=white)
+![Language](https://img.shields.io/badge/Language-Hinglish-8054A8?style=flat-square)
+![Level](https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-EA7C36?style=flat-square)
+![Practice](https://img.shields.io/badge/Focus-Labs%20%26%20CTFs-3268A8?style=flat-square)
+
 Beginner-friendly Hinglish notes for Linux fundamentals, labs and CTF practice.
 
 > **Coverage:** Limited video frames were reviewed; the videos were not watched in full and their narration was not analyzed. Additional foundational and lab material is included.
+
+## Overview
+
+Linux seekhne ke liye ek practical guide: concepts ko Hinglish mein samjho, command ka syntax aur examples dekho, aur phir isolated practice environment mein khud try karo. Notes Ubuntu/Debian aur Bash examples par focus karti hain, saath mein beginner lab aur CTF preparation ke fundamentals bhi cover karti hain.
+
+### What's inside
+
+- Terminal basics, commands, help aur filesystem navigation
+- Files, text search, pipes aur shell environment
+- Permissions, processes, packages, networking aur storage
+- File inspection, archives, HTTP aur lab practice basics
+- Command breakdowns, safety notes aur hands-on exercises
+
+## Table of contents
+
+1. [Guide kaise use karein](#start)
+2. [Terminal aur commands](#terminal)
+3. [Paths aur navigation](#paths)
+4. [Files aur folders](#files)
+5. [Text searching](#search)
+6. [Shell environment](#shell)
+7. [Permissions](#permissions)
+8. [Processes aur resources](#process)
+9. [Packages aur services](#software)
+10. [Networking aur SSH](#network)
+11. [Storage aur mounts](#storage)
+12. [Lab aur CTF toolkit](#ctf)
+13. [Practice lab](#practice)
+
+---
 
 <a id="start"></a>
 
